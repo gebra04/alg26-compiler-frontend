@@ -1,0 +1,5 @@
+/alg26
+/*.o
+/parser.c
+/parser.h
+/lexer.c
